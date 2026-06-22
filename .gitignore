@@ -15,7 +15,6 @@ env/
 *.csv
 *.mat
 *.xlsx
-*.txt
 segments_cache/
 Results*/
 results*/
